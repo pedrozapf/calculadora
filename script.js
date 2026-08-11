@@ -6,6 +6,7 @@ let sub;
 let multi;
 let div;
 
+function calculadora(){
 nome = prompt ("Qual é seu nome mardito");
 alert("Olá," + nome + "! Seja bem vindo a nossa calculadora");
 numero1 = Number (prompt ("Digite o primeiro numero"));
@@ -16,3 +17,9 @@ multi = numero1 * numero2;
 div = numero1 / numero2;
 
 alert("o reultado é: \nsoma: " + soma + " \nsubtração: " + sub + "\nmultiplicação: " + multi + "\ndivisão: " + div);
+
+
+
+
+
+}
